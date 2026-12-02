@@ -6,7 +6,7 @@
 Summary:	 A client certificate authentication module for apache
 Name:		apache-%{mod_name}
 Version:	0.3
-Release: 	5
+Release: 	6
 Group:		System/Servers
 License:	Apache License
 URL:		https://sourceforge.net/projects/modauthcertific/
